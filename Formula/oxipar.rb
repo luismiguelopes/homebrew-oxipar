@@ -6,23 +6,23 @@ class Oxipar < Formula
   on_macos do
     # One universal binary serves both architectures.
     on_intel do
-      url "https://github.com/luismiguelopes/oxipar/releases/download/v0.2.3/oxipar-0.2.3-universal-apple-darwin.tar.gz"
-      sha256 "afa9d9fef831b85e03d12f01e3d7c9a4292756a3eb42d23fb4988acb2c08f769"
+      url "https://github.com/luismiguelopes/oxipar/releases/download/v0.2.4/oxipar-0.2.4-universal-apple-darwin.tar.gz"
+      sha256 "5ba239ad87831f4dc408920fb20af2ef5b24a5fee75bfeb9b24c3d31d8992b68"
     end
     on_arm do
-      url "https://github.com/luismiguelopes/oxipar/releases/download/v0.2.3/oxipar-0.2.3-universal-apple-darwin.tar.gz"
-      sha256 "afa9d9fef831b85e03d12f01e3d7c9a4292756a3eb42d23fb4988acb2c08f769"
+      url "https://github.com/luismiguelopes/oxipar/releases/download/v0.2.4/oxipar-0.2.4-universal-apple-darwin.tar.gz"
+      sha256 "5ba239ad87831f4dc408920fb20af2ef5b24a5fee75bfeb9b24c3d31d8992b68"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/luismiguelopes/oxipar/releases/download/v0.2.3/oxipar-0.2.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e9b45acbcdcd90b4a46abbf95aa9d094406e60ef0f6f3e903e7cc2b30a832b36"
+      url "https://github.com/luismiguelopes/oxipar/releases/download/v0.2.4/oxipar-0.2.4-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f4afbe74db81ed1ff28589885c788f3fb0a8c9a3f3296a24ad533c21a2a60d20"
     end
     on_arm do
-      url "https://github.com/luismiguelopes/oxipar/releases/download/v0.2.3/oxipar-0.2.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b7be9c21f8b5dff6d9e5bb9b2545f9d8430ca1cd1ecd220b8064e8fa85c1152d"
+      url "https://github.com/luismiguelopes/oxipar/releases/download/v0.2.4/oxipar-0.2.4-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "bdff9e3ac4eea5db2e5ee74d69d1291fce0cfb2bf0b2969b41b755abf78f6c49"
     end
   end
 
